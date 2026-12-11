@@ -6,7 +6,7 @@ What is being made. The morning lessons that keep it honest live in the immersiv
 
 One page. One sitting. No account and no server. The share is a link and a card that reads clearly in a message.
 
-The visitor is seated at the table. Over about a minute the question opens, a few languages arrive with the practice that gives each word its meaning, the window and the candles hold the quiet, and the minute rests wide enough to see both places at the table. The set of languages is chosen in the brief, before any finished model, and each one has a source Key accepts.
+The visitor has been sent the card and opens it full screen. Over about a minute the letter names the ways of loving, the window and the candles hold the room, the Valentine close is signed, and the last beat answers the title. The English letter can carry this. A word from another language is used only with a source Key accepts. The room is not started.
 
 The room is about as complex as A Digital Mandir. The time for the room is seven days, about 84 hours. That size treats the Mandir as one workday plus a few hours at night, called 12 hours, which was never logged.
 
@@ -14,12 +14,18 @@ The room is about as complex as A Digital Mandir. The time for the room is seven
 
 Six beats. They may overlap. The times are written down when the empty room exists. They are not a film yet.
 
-1. The seat. The table edge, one candle, the near glass.
-2. The question. What the word is asking, in the language the visitor reads first.
-3. Another word. A second language, and what people do that the word is for.
-4. The window. The blue hour, the warm rim on the glass.
-5. The table. Flowers that stay out of the glass, linen, the second place.
-6. The rest. Both chairs, the question still in the room, nothing asking to be clicked. The same piano may be ending. It does not loop, and a second piece does not start.
+1. The seat. The card has just been opened. The table edge, one candle, the near glass. The window is blue only at the edge of the eye.
+2. The question. The smaller line in the room: What is love? Beside it, I love you as a friend.
+3. Another word. Another way of loving: as a mother, as a father, as a child, as a lover. The way already said stays.
+4. The window. The blue hour, the warm rim on the glass. A word in the glass is a reflection.
+5. The table. Both places, both flames. The Valentine close is signed here. The wording is not locked. Flowers, if they are there, stay out of the glass.
+6. The rest. The ways have been named and the Valentine close has been signed. Then, in type in the room, not on a slate:
+
+What is love?
+…
+Love is everything.
+
+The question is the smaller line. The ellipsis is a pause. "Everything" is the big word, readable on a phone, not a poster. The same piano may be ending. It does not loop, and a second piece does not start.
 
 ## Sound and credits
 
@@ -47,4 +53,4 @@ When the room is accepted, and only then, two videos are made by choreographing 
 
 ## Left out
 
-A heart builder, a runaway button, a relationship timer, fireworks, a second room, sound before a tap, live cloth left running, a plant that is one frozen mesh being asked to grow, a timeline app as the place the minute lives, and any frame time invented from an emulator.
+A heart builder, a store, a cart, a checkout, a logo, a runaway button, a relationship timer, fireworks, a second room, sound before a tap, live cloth left running, a plant that is one frozen mesh being asked to grow, a timeline app as the place the minute lives, a title slate, and any frame time invented from an emulator.

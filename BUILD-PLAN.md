@@ -1,6 +1,10 @@
 # Build plan
 
-This is the how, and it stays in this repo. The hub does not carry it. Nothing here is permission to start. The conductor has to say Key agreed.
+This is the how. Nothing here is permission to start. The conductor has to say Key agreed. The room is not started.
+
+The reading copy of the week, with the lessons to open, is the scope in the study hub. This file does not keep a second teaching plan. The spoken lessons are `immersive-web-craft/projects/what-is-love/TEACHING-PLAN.md`.
+
+The card is the letter. The last beat answers the title with the locked lines in the storyboard. The week below is the same order as the hub scope.
 
 The week in `SCOPE.md` is the schedule. Each morning, say the lesson in the craft repo, `immersive-web-craft/projects/what-is-love/TEACHING-PLAN.md`, before the day's work.
 

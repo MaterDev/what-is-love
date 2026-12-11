@@ -2,11 +2,17 @@
 
 ## Vision
 
-What Is Love sits a person down at a winter table and asks a question they already think they can answer. What does this word mean. The hour shows that the answer depends on the language, and on what people actually do with it. A window is still blue. Two candles are already lit. The room is quiet enough for the question.
+What Is Love is one card in a greeting-card line: a person buys a full-screen piece and sends it, and the receiver opens that piece as the gift.
 
-It is heartfelt, sentimental, and made to be thought about. It is beautiful in the way a cared-for room is beautiful: light, cloth, glass, and dark that is allowed to stay dark.
+The card is a letter. One voice loves you as a friend, as a mother, as a father, as a child, as a lover, and in the ways still unnamed, then signs a Valentine close. The wording of that close is not locked. The sense is happy Valentine's Day, yours truly. The winter dining room, blue window, and two candles are the inside of this card, not a demo. The title and the ending are the same sentence, answered. After the ways, and after the close, the last beat holds this in the room:
 
-The page is something Key can send. It is also the sample of a practice. A private page for an occasion, at about the weight of A Digital Mandir, made on purpose.
+What is love?
+…
+Love is everything.
+
+The question is the smaller line. The ellipsis is a pause. Everything is the big word.
+
+It is heartfelt, sentimental, and made to be thought about. It is beautiful in the way a cared-for room is beautiful: light, cloth, glass, and dark that is allowed to stay dark. There is no store on the page. "The card company" is a stand-in, not a name, and there is no logo. The room is not started.
 
 ## Acceptance
 
@@ -15,8 +21,14 @@ The room is accepted when all of these are true.
 - A person who did not build it can sit the whole minute without the mood breaking.
 - They would forward the link.
 - The question is felt, not announced as a lesson title and then abandoned.
-- More than one language is present, and each word is tied to a practice, not stuck on as a vocabulary label.
-- The sources for those words can be named. A pop list of "words for love" is not accepted as the content.
+- The letter names the ways of loving, and the English can carry that if a translation is not yet sourced. An unsourced word is a gap, not a glossary.
+- The sources for any word from another language can be named. A pop list of "words for love" is not accepted as the content.
+- The last beat holds the locked ending in the room: the smaller line "What is love?", a pause, then "Love is everything." "Everything" stays readable on a phone and does not cover the picture.
+- The primary surface is a phone, and it is actually performant there. A software renderer or a simulator is not a phone result.
+- Desktop is a fuller, more vibrant version of the same card, with a real reason to be there.
+- Tablet stays performant. It is not the main focus.
+- Touch, mouse, and gesture each have a deliberate path. The piece is full screen.
+- prefers-reduced-motion still receives the whole letter, including the ending.
 - The window reads cold and the candles read warm.
 - Nothing cuts through a wall or a glass. Flowers, if they are there, read as flowers.
 - Sound starts only after a tap. The piece is Winter Poem, solo piano by Nadia Cripps, one minute and seventeen seconds. The record is `mood/MUSIC.md`.
