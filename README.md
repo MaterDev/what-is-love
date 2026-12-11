@@ -1,0 +1,13 @@
+# What Is Love
+
+A single-page immersive room about what the word love means, and how people practice it, in a winter dining room. It is not started.
+
+Key reads the charter and the scope in the study hub, in the Projects section, module What Is Love.
+
+This repo is the build side:
+
+- `CHARTER.md` and `SCOPE.md` match the hub lessons.
+- `BUILD-PLAN.md` is the week. The spoken lessons for each morning are owned by the skills repo, in `projects/what-is-love/TEACHING-PLAN.md` there.
+- `mood/` is the research and the storyboard.
+
+The contractor that does the work is the skills repo. Open that repo and you are briefed. This one assumes you already read the conductor.

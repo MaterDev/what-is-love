@@ -1,0 +1,44 @@
+# Scope
+
+What is being made. The morning lessons that keep it honest live in the skills repo.
+
+## The visitor
+
+One page. One sitting. No account and no server. The share is a link and a card that reads clearly in a message.
+
+The visitor is seated at the table. Over about a minute the question opens, a few languages arrive with the practice that gives each word its meaning, the window and the candles hold the quiet, and the minute rests wide enough to see both places at the table. The set of languages is chosen in the brief, before any finished model, and each one has a source Key accepts.
+
+The room is about as complex as A Digital Mandir. The time for the room is seven days, about 84 hours. That size treats the Mandir as one workday plus a few hours at night, called 12 hours, which was never logged.
+
+## The minute
+
+Six beats. They may overlap. The times are written down when the empty room exists. They are not a film yet.
+
+1. The seat. The table edge, one candle, the near glass.
+2. The question. What the word is asking, in the language the visitor reads first.
+3. Another word. A second language, and what people do that the word is for.
+4. The window. The blue hour, the warm rim on the glass.
+5. The table. Flowers that stay out of the glass, linen, the second place.
+6. The rest. Both chairs, the question still in the room, nothing asking to be clicked.
+
+## The week
+
+| Day | Hours | What is finished |
+| --- | ---: | --- |
+| 1 | 8 | The brief. The words and their sources. Frame one. The left-out list. Budget lines left blank for Key. |
+| 2 | 12 | The empty room can play the six beats. One sentence after sitting through it. |
+| 3 | 14 | The window is cold, the candles are warm, and a frame cost is written with the machine's name. |
+| 4 | 12 | Solids stay out of walls, glass, and each other. |
+| 5 | 14 | Flowers are settled as separate stems and locked. Words sit in the room without cutting through it. |
+| 6 | 12 | The minute plays. Sound starts on a tap. A link can be sent. |
+| 7 | 12 | A real desktop and a real phone. Cuts are chosen. The bar is met or the miss is named. |
+
+84 hours. The spoken lesson before each day is `TEACHING-PLAN.md` in the skills repo, under this project's memory.
+
+## The films, after
+
+When the room is accepted, and only then, two videos are made by choreographing cameras through the same scene. Horizontal and vertical. Each one is meaningful if it is the only one a person sees. Holds, reveals, focus, light, and cuts are all available. A simple path is not the limit, and it is not forbidden. These films are outside the 84 hours. They are not started early to make the room feel finished.
+
+## Left out
+
+A heart builder, a runaway button, a relationship timer, fireworks, a second room, sound before a tap, live cloth left running, a plant that is one frozen mesh being asked to grow, a timeline app as the place the minute lives, and any frame time invented from an emulator.
