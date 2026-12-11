@@ -7,3 +7,5 @@ The craft skills live in the private repo `MaterDev/immersive-web-craft`, checke
 This repo holds the charter, the scope, the build plan, and the mood. The study hub holds the charter and the scope as lessons, and those lessons are the ones Key reads. If the two drift, the hub is the one he is looking at, and you bring this repo back in line with it.
 
 The machine rule is in the skills repo: new work stays inside `/Users/key/Code/StudyHub`.
+
+`CLAUDE.md` and `GEMINI.md` only import this file. Leave each of them as that one line. The study hub writes the rule for this in `../../hub/docs/AGENT-CONTEXT.md`.
