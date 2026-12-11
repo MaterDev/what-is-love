@@ -8,6 +8,6 @@ This repo is the build side:
 
 - `CHARTER.md` and `SCOPE.md` match the hub lessons.
 - `BUILD-PLAN.md` is the week. The spoken lessons for each morning are owned by the craft repo, in `projects/what-is-love/TEACHING-PLAN.md` there.
-- `mood/` is the research and the storyboard.
+- `mood/` is the research, the storyboard, and `MUSIC.md`, the piece and its license.
 
 The skills for making the experience live in `immersive-web-craft`. Open that repo and you are briefed. This one assumes you already read its conductor. Study Hub only holds the charter Key reads.

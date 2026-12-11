@@ -19,7 +19,13 @@ Six beats. They may overlap. The times are written down when the empty room exis
 3. Another word. A second language, and what people do that the word is for.
 4. The window. The blue hour, the warm rim on the glass.
 5. The table. Flowers that stay out of the glass, linen, the second place.
-6. The rest. Both chairs, the question still in the room, nothing asking to be clicked.
+6. The rest. Both chairs, the question still in the room, nothing asking to be clicked. The same piano may be ending. It does not loop, and a second piece does not start.
+
+## Sound and credits
+
+Winter Poem, by Nadia Cripps, one minute and seventeen seconds, plays once under those six beats, and only after a tap, the same rule as the mandir chant. It does not restart when the word changes. The Pixabay page tags it slow, sentimental, romantic, dreamy, hopeful, elegant, and floating, and the description also calls it melancholic. The file has not been heard. The license, the waveform note, and the alternate are in `mood/MUSIC.md`. If the written times run past 1:17, the alternate is Nostalgic Memories in Winter, 3:45, same composer, same Pixabay Content License.
+
+On the page, one quiet line, in the manner of the mandir's corner credit: music by Nadia Cripps, and that the full credits can be opened. The full credits name the music, the images, the models, the words and their sources, and the code libraries. They are not set across the room. Every Study Hub project uses this split. The hub document is `docs/CREDITS.md`. Graphic rooms also keep it in the craft standards.
 
 ## The week
 
@@ -30,7 +36,7 @@ Six beats. They may overlap. The times are written down when the empty room exis
 | 3 | 14 | The window is cold, the candles are warm, and a frame cost is written with the machine's name. |
 | 4 | 12 | Solids stay out of walls, glass, and each other. |
 | 5 | 14 | Flowers are settled as separate stems and locked. Words sit in the room without cutting through it. |
-| 6 | 12 | The minute plays. Sound starts on a tap. A link can be sent. |
+| 6 | 12 | The minute plays. Winter Poem starts on a tap. A link can be sent. |
 | 7 | 12 | A real desktop and a real phone. Cuts are chosen. The bar is met or the miss is named. |
 
 84 hours. The spoken lesson before each day is `TEACHING-PLAN.md` in the craft repo, under this project's memory.

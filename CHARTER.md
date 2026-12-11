@@ -19,7 +19,8 @@ The room is accepted when all of these are true.
 - The sources for those words can be named. A pop list of "words for love" is not accepted as the content.
 - The window reads cold and the candles read warm.
 - Nothing cuts through a wall or a glass. Flowers, if they are there, read as flowers.
-- Sound starts only after a tap.
+- Sound starts only after a tap. The piece is Winter Poem, solo piano by Nadia Cripps, one minute and seventeen seconds. The record is `mood/MUSIC.md`.
+- One quiet line on the page names Nadia Cripps and that the full credits can be opened. The full list holds the music, the images, the models, the words and their sources, and the libraries. That split is the hub credits standard, and it applies to every Study Hub project.
 - A person who asked for less motion still gets the whole meaning.
 - Where WebGPU is missing, the link still opens onto the room.
 - The numbers that decide a cut come from a real desktop GPU and a real phone, over https.
@@ -35,3 +36,7 @@ Color, as a grade to aim at, not a brand system. Dim room `#1A1416`. Bordeaux `#
 The words are the subject. They are set so they can be read, and so they belong in the room. They are not a subtitle track pasted on a screensaver.
 
 Open references, not copied shots. Noomo's ValenTime, live at valentime.noomoagency.com, is the finished WebGPU valentine. It ends in a heart you style and send. We do not retell it. A blue-hour interior photograph is the light. Feature Library's quarter-million-particle mist, measured near 1.65 ms on a laptop GPU in December 2026, is a technique with a cost, and it is not the first candle.
+
+## Sound
+
+Winter Poem plays once under the minute, and only after a tap. It does not change when the language changes, and it does not loop. The Pixabay page was read on 11 December 2026. The file has not been heard. If the written times run past 1:17, the alternate in `mood/MUSIC.md` is Nostalgic Memories in Winter, by the same composer, under the same license. Choosing the piece does not start the room.
