@@ -22,7 +22,7 @@ Three.js publishes smaller godrays and volumetric light on the WebGPU path. Thos
 
 ## Motion and simulation, from Key's own work
 
-The motion paper and the WebGPU field guide are summarized in the skills repo. What the mood takes from them is restraint. One focus in a moment. The still room first. A complete picture for someone who wants less motion. Compute where the light needs it, and a simpler picture where the browser cannot do that. Stems that bend are posed and saved. The minute is directed. It is not a simulation left running because the guide has a chapter on emergence.
+The motion paper and the WebGPU field guide are summarized in the immersive-web craft repo. What the mood takes from them is restraint. One focus in a moment. The still room first. A complete picture for someone who wants less motion. Compute where the light needs it, and a simpler picture where the browser cannot do that. Stems that bend are posed and saved. The minute is directed. It is not a simulation left running because the guide has a chapter on emergence.
 
 ## Open material
 

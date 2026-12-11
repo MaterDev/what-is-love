@@ -7,7 +7,7 @@ Key reads the charter and the scope in the study hub, in the Projects section, m
 This repo is the build side:
 
 - `CHARTER.md` and `SCOPE.md` match the hub lessons.
-- `BUILD-PLAN.md` is the week. The spoken lessons for each morning are owned by the skills repo, in `projects/what-is-love/TEACHING-PLAN.md` there.
+- `BUILD-PLAN.md` is the week. The spoken lessons for each morning are owned by the craft repo, in `projects/what-is-love/TEACHING-PLAN.md` there.
 - `mood/` is the research and the storyboard.
 
-The contractor that does the work is the skills repo. Open that repo and you are briefed. This one assumes you already read the conductor.
+The skills for making the experience live in `immersive-web-craft`. Open that repo and you are briefed. This one assumes you already read its conductor. Study Hub only holds the charter Key reads.

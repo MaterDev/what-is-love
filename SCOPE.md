@@ -1,6 +1,6 @@
 # Scope
 
-What is being made. The morning lessons that keep it honest live in the skills repo.
+What is being made. The morning lessons that keep it honest live in the immersive-web craft repo.
 
 ## The visitor
 
@@ -33,7 +33,7 @@ Six beats. They may overlap. The times are written down when the empty room exis
 | 6 | 12 | The minute plays. Sound starts on a tap. A link can be sent. |
 | 7 | 12 | A real desktop and a real phone. Cuts are chosen. The bar is met or the miss is named. |
 
-84 hours. The spoken lesson before each day is `TEACHING-PLAN.md` in the skills repo, under this project's memory.
+84 hours. The spoken lesson before each day is `TEACHING-PLAN.md` in the craft repo, under this project's memory.
 
 ## The films, after
 
